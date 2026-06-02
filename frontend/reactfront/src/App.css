@@ -1,0 +1,248 @@
+.app {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 24px 12px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.page-card {
+  width: min(560px, 100%);
+  margin: 0 auto;
+  padding: 8px 0 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.title {
+  margin: 0 0 12px;
+  color: #242424;
+  font-family: "Copperplate Gothic Bold", Copperplate, "Copperplate Gothic Light", fantasy;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.subtitle {
+  margin: 0 0 22px;
+  color: #5a5a5a;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.form-box {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 auto 16px;
+  padding: 14px;
+  text-align: center;
+  background: #f5f5f5;
+  border: 2px solid #555555;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.form-box h3 {
+  margin: 0 0 10px;
+  color: #333333;
+}
+
+.add-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.input-box {
+  width: 100%;
+  max-width: 190px;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  color: #222222;
+  background: #ffffff;
+  border: 2px solid #9a9a9a;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.input-box:hover,
+.input-box:focus {
+  border-color: #444444;
+  box-shadow: 0 0 0 4px rgba(68, 68, 68, 0.12);
+  transform: translateY(-1px);
+}
+
+.small-input {
+  max-width: 100%;
+  padding: 9px 10px;
+  font-size: 14px;
+}
+
+.btn {
+  min-width: 78px;
+  margin: 4px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.post-btn {
+  background: #303030;
+}
+
+.post-btn:hover {
+  background: #111111;
+}
+
+.update-btn {
+  background: #4b5563;
+}
+
+.update-btn:hover {
+  background: #374151;
+}
+
+.edit-btn {
+  background: #6b7280;
+}
+
+.edit-btn:hover {
+  background: #4b5563;
+}
+
+.delete-btn {
+  background: #e11d48;
+}
+
+.delete-btn:hover {
+  background: #be123c;
+}
+
+.cancel-btn {
+  background: #64748b;
+}
+
+.cancel-btn:hover {
+  background: #475569;
+}
+
+.message-text {
+  margin: -8px 0 18px;
+  color: #15803d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.error-text {
+  color: #dc2626;
+}
+
+.products-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-card {
+  min-height: 90px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  color: #222222;
+  background: #f5f5f5;
+  border: 2px solid #555555;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.product-info {
+  min-width: 0;
+}
+
+.product-card h2 {
+  margin: 6px 0 4px;
+  color: #333333;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.product-card p {
+  margin: 4px 0;
+}
+
+.product-id {
+  color: #666666;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+}
+
+.edit-panel {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.edit-panel .product-id,
+.edit-panel .card-actions {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 560px) {
+  .app {
+    padding: 16px 10px;
+  }
+
+  .page-card {
+    padding: 18px 12px;
+  }
+
+  .product-card {
+    align-items: flex-start;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card-actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .edit-panel {
+    grid-template-columns: 1fr;
+  }
+}
